@@ -1,0 +1,339 @@
+[
+ {
+  "abbr": "AL",
+  "state": "Alabama",
+  "program_url": "https://adem.alabama.gov/water/drinking-water-branch/information-public-water-systems/adem-drinking-water-laboratory-certification-program",
+  "list_url": "https://adem.alabama.gov/programs/water/drinkingwater/labcert.cnt"
+ },
+ {
+  "abbr": "AK",
+  "state": "Alaska",
+  "program_url": "https://dec.alaska.gov/eh/lab/drinking-water",
+  "list_url": "https://dec.alaska.gov/eh/lab/drinking-water"
+ },
+ {
+  "abbr": "AS",
+  "state": "American Samoa",
+  "program_url": "https://www.asepa.gov/drinking-water",
+  "list_url": "mailto:laboratory@epa.as.gov"
+ },
+ {
+  "abbr": "AZ",
+  "state": "Arizona",
+  "program_url": "https://www.azdhs.gov/preparedness/state-laboratory/lab-licensure-certification/index.php#laboratory-licensure-home%20",
+  "list_url": "https://ells-lab-search.azdhs.gov/DrinkingWaterTestingLabs/drinkingwatersearchcontentpage"
+ },
+ {
+  "abbr": "AR",
+  "state": "Arkansas",
+  "program_url": "https://www.healthy.arkansas.gov/programs-services/topics/arkansas-public-health-laboratory",
+  "list_url": "https://healthy.arkansas.gov/programs-services/public-health-safety/arkansas-public-health-laboratory/water-microbiology-laboratory/"
+ },
+ {
+  "abbr": "CA",
+  "state": "California",
+  "program_url": "https://www.waterboards.ca.gov/drinking_water/certlic/labs/",
+  "list_url": "https://waterboards.maps.arcgis.com/apps/webappviewer/index.html?id=bd0bd8b42b1944058244337bd2a4ebfa"
+ },
+ {
+  "abbr": "CO",
+  "state": "Colorado",
+  "program_url": "https://cdphe.colorado.gov/dwlabs",
+  "list_url": "https://cdphe.colorado.gov/dwlabs"
+ },
+ {
+  "abbr": "MP",
+  "state": "Northern Mariana Islands",
+  "program_url": "https://www.deq.gov.mp/",
+  "list_url": "https://www.deq.gov.mp/surveillance-laboratory.html"
+ },
+ {
+  "abbr": "CT",
+  "state": "Connecticut",
+  "program_url": "https://portal.ct.gov/dph/Environmental-Health/Environmental-Laboratory-Certification/Environmental-Laboratory-Certification",
+  "list_url": "https://portal.ct.gov/dph/Environmental-Health/Environmental-Laboratory-Certification/Environmental-Laboratory-Certification"
+ },
+ {
+  "abbr": "DE",
+  "state": "Delaware",
+  "program_url": "https://www.dhss.delaware.gov/dhss/dph/hsp/dwlabcert.html",
+  "list_url": "https://www.dhss.delaware.gov/dhss/dph/hsp/dwlabcert.html"
+ },
+ {
+  "abbr": "DC",
+  "state": "District of Columbia",
+  "program_url": "https://www.epa.gov/aboutepa/about-region-3s-laboratory-and-field-services-epas-environmental-science-center",
+  "list_url": null
+ },
+ {
+  "abbr": "FL",
+  "state": "Florida",
+  "program_url": "https://www.floridahealth.gov/programs-and-services/public-health-laboratories/laboratory-services/environmental-laboratory-certification/index.html",
+  "list_url": "https://qlik.dep.state.fl.us/anon/sense/app/17c7c199-2c02-4f1e-9288-ad20a293694a/sheet/6b78ca2c-709e-46ce-9601-2fcf1aa3547e/state/analysis"
+ },
+ {
+  "abbr": "GA",
+  "state": "Georgia",
+  "program_url": "https://epd.georgia.gov/forms-permits/watershed-protection-branch-forms-permits/drinking-water-forms",
+  "list_url": "https://epd.georgia.gov/epd-laboratory-operations"
+ },
+ {
+  "abbr": "GU",
+  "state": "Guam",
+  "program_url": "http://epa.guam.gov/programs/analytical-and-lab/",
+  "list_url": "mailto:rudy.paulino@epa.guam.gov"
+ },
+ {
+  "abbr": "HI",
+  "state": "Hawaii",
+  "program_url": "https://health.hawaii.gov/statelab/dwcp/",
+  "list_url": "https://health.hawaii.gov/sdwb/"
+ },
+ {
+  "abbr": "ID",
+  "state": "Idaho",
+  "program_url": "https://epa.illinois.gov/topics/labs/lab-accreditation.html",
+  "list_url": "https://publicdocuments.dhw.idaho.gov/WebLink/Browse.aspx?id=2940&dbid=0&repo=PUBLIC-DOCUMENTS"
+ },
+ {
+  "abbr": "IL",
+  "state": "Illinois",
+  "program_url": "https://epa.illinois.gov/topics/labs/lab-accreditation.html",
+  "list_url": "https://epa.illinois.gov/topics/labs/lab-accreditation/accredited-labs.html"
+ },
+ {
+  "abbr": "IN",
+  "state": "Indiana",
+  "program_url": "https://www.in.gov/health/laboratories/drinking-water-laboratory-certification/",
+  "list_url": "https://www.in.gov/health/laboratories/drinking-water-laboratory-certification/"
+ },
+ {
+  "abbr": "IA",
+  "state": "Iowa",
+  "program_url": "https://www.iowadnr.gov/environmental-protection/water-quality/environmental-laboratory-certification-program",
+  "list_url": "https://programs.iowadnr.gov/labcert/Home/PublicSearch"
+ },
+ {
+  "abbr": "KS",
+  "state": "Kansas",
+  "program_url": "https://www.kdhe.ks.gov/1117/Environmental-Laboratory-Accreditation-P",
+  "list_url": "https://www.kdhe.ks.gov/1286/Kansas-Environmental-Lab-Accreditation-D"
+ },
+ {
+  "abbr": "KY",
+  "state": "Kentucky",
+  "program_url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/LabCert/Pages/Drinking-Water-Lab-Certification-Program.aspx",
+  "list_url": "mailto:DOWLabCertification@ky.gov"
+ },
+ {
+  "abbr": "LA",
+  "state": "Louisiana",
+  "program_url": "https://ldh.la.gov/page/490",
+  "list_url": "https://ldh.la.gov/page/490"
+ },
+ {
+  "abbr": "ME",
+  "state": "Maine",
+  "program_url": "https://www.maine.gov/dhhs/mecdc/environmental-health/dwp/professionals/labCert.shtml",
+  "list_url": "https://www.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/CommercialListMaineLabs.pdf"
+ },
+ {
+  "abbr": "MD",
+  "state": "Maryland",
+  "program_url": "https://mde.maryland.gov/programs/Water/water_supply/Pages/wsp-labcert.aspx",
+  "list_url": "https://mde.maryland.gov/programs/water/water_supply/Documents/MD%20Certified%20Drinking%20Water%20Lab%20list.pdf"
+ },
+ {
+  "abbr": "MA",
+  "state": "Massachusetts",
+  "program_url": "https://www.mass.gov/certified-laboratories",
+  "list_url": "https://eeaonline.eea.state.ma.us/DEP/Labcert/Labcert.aspx"
+ },
+ {
+  "abbr": "MI",
+  "state": "Michigan",
+  "program_url": "https://www.michigan.gov/egle/about/organization/remediation-and-redevelopment/laboratory/certifications",
+  "list_url": "https://www.michigan.gov/egle/about/organization/remediation-and-redevelopment/laboratory/certifications"
+ },
+ {
+  "abbr": "MN",
+  "state": "Minnesota",
+  "program_url": "https://www.health.state.mn.us/accreditation",
+  "list_url": "https://eldo.web.health.state.mn.us/public/accreditedlabs/labsearch.seam?cid=11315"
+ },
+ {
+  "abbr": "MS",
+  "state": "Mississippi",
+  "program_url": "https://msdh.ms.gov/page/14,1109,188.html",
+  "list_url": "https://msdh.ms.gov/page/14,1112,188.html"
+ },
+ {
+  "abbr": "MO",
+  "state": "Missouri",
+  "program_url": "https://dnr.mo.gov/water/business-industry-other-entities/certified-laboratories",
+  "list_url": "https://dnr.mo.gov/water/business-industry-other-entities/certified-laboratories"
+ },
+ {
+  "abbr": "MT",
+  "state": "Montana",
+  "program_url": "https://dphhs.mt.gov/publichealth/laboratoryservices/waterlaboratorycertificationprogram",
+  "list_url": "https://dphhs.mt.gov/publichealth/LaboratoryServices/WaterLaboratoryCertificationProgram"
+ },
+ {
+  "abbr": "NE",
+  "state": "Nebraska",
+  "program_url": "https://dhhs.ne.gov/Pages/Lab-Certification-Requirements.aspx",
+  "list_url": "https://dhhs.ne.gov/Pages/Lab-Certification-Requirements.aspx"
+ },
+ {
+  "abbr": "NV",
+  "state": "Nevada",
+  "program_url": "https://ndep.nv.gov/water/lab-certification",
+  "list_url": "https://ndep.nv.gov/water/lab-certification"
+ },
+ {
+  "abbr": "NH",
+  "state": "New Hampshire",
+  "program_url": "http://des.nhdoit.acsitefactory.com/water/drinking-water/new-hampshire-environmental-laboratory-accreditation-program",
+  "list_url": "https://www4.des.state.nh.us/CertifiedLabs/Certified-Method.aspx"
+ },
+ {
+  "abbr": "NJ",
+  "state": "New Jersey",
+  "program_url": "https://dep.nj.gov/dsr/oqa/laboratory-certification-programs/",
+  "list_url": "https://njems.nj.gov/DataMiner/"
+ },
+ {
+  "abbr": "NM",
+  "state": "New Mexico",
+  "program_url": "https://www.env.nm.gov/drinking_water/lab-certification/",
+  "list_url": "https://www.env.nm.gov/drinking_water/sampling-and-analysis/"
+ },
+ {
+  "abbr": "NY",
+  "state": "New York",
+  "program_url": "https://www.wadsworth.org/regulatory/elap",
+  "list_url": "https://apps.health.ny.gov/pubdoh/applinks/wc/elappublicweb/"
+ },
+ {
+  "abbr": "NC",
+  "state": "North Carolina",
+  "program_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+  "list_url": "https://slphreporting.dph.ncdhhs.gov/Certification/CertifiedLaboratory.asp",
+  "note": "EPA PDF program link for NC points to a South Carolina page; using the NC list link."
+ },
+ {
+  "abbr": "ND",
+  "state": "North Dakota",
+  "program_url": "https://www.hhs.nd.gov/Laboratory-services/water-testing",
+  "list_url": "mailto:lwell@nd.gov"
+ },
+ {
+  "abbr": "OH",
+  "state": "Ohio",
+  "program_url": "https://epa.ohio.gov/divisions-and-offices/drinking-and-ground-waters/public-water-systems/laboratory-certification",
+  "list_url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/28/documents/labcert/Combined-Lab-List.pdf"
+ },
+ {
+  "abbr": "OK",
+  "state": "Oklahoma",
+  "program_url": "https://www.deq.ok.gov/state-environmental-laboratory-services/laboratory-accreditation/",
+  "list_url": "https://labaccreditation.deq.ok.gov/labaccreditation/"
+ },
+ {
+  "abbr": "OR",
+  "state": "Oregon",
+  "program_url": "https://www.oregon.gov/OHA/PH/LaboratoryServices/EnvironmentalLaboratoryAccreditation/Pages/index.aspx",
+  "list_url": "https://orelap.state.or.us/searchLabs"
+ },
+ {
+  "abbr": "PA",
+  "state": "Pennsylvania",
+  "program_url": "https://www.pa.gov/services/dep/apply-for-laboratory-accreditation",
+  "list_url": "http://cedatareporting.pa.gov/Reportserver/Pages/ReportViewer.aspx?/Public/DEP/Labs/SSRS/Lab_Certification"
+ },
+ {
+  "abbr": "PR",
+  "state": "Puerto Rico",
+  "program_url": "https://www.salud.pr.gov/CMS/72",
+  "list_url": "mailto:nasanchez@salud.gov.pr"
+ },
+ {
+  "abbr": "RI",
+  "state": "Rhode Island",
+  "program_url": "https://health.ri.gov/find/labs/analytical/#fee%20",
+  "list_url": "https://health.ri.gov/laboratory-testing/certified-analytical-laboratories"
+ },
+ {
+  "abbr": "SC",
+  "state": "South Carolina",
+  "program_url": "https://www.des.sc.gov/permits-regulations/laws-regulations-regulatory-updates/environmental-regulations/environmental-laboratory-certification",
+  "list_url": "https://www.des.sc.gov/permits-regulations/laws-regulations-regulatory-updates/environmental-regulations/environmental-laboratory-certification/commercial-environmental-laboratory-mapping-celmapp"
+ },
+ {
+  "abbr": "SD",
+  "state": "South Dakota",
+  "program_url": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/LaboratoryCert.aspx",
+  "list_url": "https://danr.sd.gov/OfficeOfWater/DrinkingWater/LaboratoryCert.aspx"
+ },
+ {
+  "abbr": "TN",
+  "state": "Tennessee",
+  "program_url": "https://www.tn.gov/environment/program-areas/wr-water-resources/water-quality/drinking-water-redirect/lab-certification-program.html",
+  "list_url": "https://www.tn.gov/environment/program-areas/wr-water-resources/water-quality/drinking-water-redirect/lab-certification-program.html"
+ },
+ {
+  "abbr": "TX",
+  "state": "Texas",
+  "program_url": "https://www.tceq.texas.gov/agency/qa/env_lab_accreditation.html",
+  "list_url": "https://ab.qamanager.com/publicparameters/52"
+ },
+ {
+  "abbr": "UT",
+  "state": "Utah",
+  "program_url": "https://uphl.utah.gov/certifications/environmental-laboratory-certification/",
+  "list_url": "https://uphl.utah.gov/certifications/environmental-laboratory-certification/"
+ },
+ {
+  "abbr": "VT",
+  "state": "Vermont",
+  "program_url": "https://www.healthvermont.gov/public-health-laboratory/laboratory-certification-or-approval/drinking-water-laboratory",
+  "list_url": "https://www.healthvermont.gov/sites/default/files/documents/pdf/PHL_DW-Certified-Labs.pdf"
+ },
+ {
+  "abbr": "VI",
+  "state": "Virgin Islands",
+  "program_url": "https://dpnr.vi.gov/environmental-protection/quality-assurance-quality-control/",
+  "list_url": "https://dpnr.vi.gov/contact/"
+ },
+ {
+  "abbr": "VA",
+  "state": "Virginia",
+  "program_url": "https://dgs.virginia.gov/division-of-consolidated-laboratory-services/certification-accreditation/drinking-water-labs/",
+  "list_url": "https://dgs.virginia.gov/division-of-consolidated-laboratory-services/certification-accreditation/find-a-lab/"
+ },
+ {
+  "abbr": "WA",
+  "state": "Washington",
+  "program_url": "https://ecology.wa.gov/Regulations-Permits/Permits-certifications/Laboratory-Accreditation",
+  "list_url": "https://apps.ecology.wa.gov/laboratorysearch/"
+ },
+ {
+  "abbr": "WV",
+  "state": "West Virginia",
+  "program_url": "https://dhhr.wv.gov/ols/regulatory/Pages/WaterLabCertification.aspx",
+  "list_url": "https://dhhr.wv.gov/ols/regulatory/Pages/WaterLabCertification.aspx"
+ },
+ {
+  "abbr": "WI",
+  "state": "Wisconsin",
+  "program_url": "https://dnr.wisconsin.gov/topic/LabCert",
+  "list_url": "https://apps.dnr.wi.gov/dwsportalpub/BactiLab"
+ },
+ {
+  "abbr": "WY",
+  "state": "Wyoming",
+  "program_url": "https://www.epa.gov/region8-waterops/certified-drinking-water-laboratories-systems-wyoming-and-tribal-lands-epa-region",
+  "list_url": "https://www.epa.gov/region8-waterops/certified-drinking-water-laboratories-systems-wyoming-and-tribal-lands-epa-region"
+ }
+]

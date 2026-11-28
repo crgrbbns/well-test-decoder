@@ -1,0 +1,682 @@
+{
+ "_meta": {
+  "retrieved": "2026-11-28",
+  "units_note": "Limits stored in mg/L unless unit says otherwise."
+ },
+ "sources": {
+  "npdwr": {
+   "title": "EPA National Primary Drinking Water Regulations",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  "smcl": {
+   "title": "EPA Secondary Drinking Water Standards: Guidance for Nuisance Chemicals",
+   "url": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+  },
+  "lcri": {
+   "title": "Federal Register: Lead and Copper Rule Improvements (LCRI), Oct 30 2024",
+   "url": "https://www.federalregister.gov/documents/2024/10/30/2024-23549/national-primary-drinking-water-regulations-for-lead-and-copper-improvements-lcri"
+  },
+  "pfas_ext": {
+   "title": "EPA: Proposed PFOA and PFOS Compliance Extension Rule",
+   "url": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule"
+  },
+  "pfas_resc": {
+   "title": "EPA: Proposed PFAS Rescission Rule (PFHxS, PFNA, GenX, Hazard Index)",
+   "url": "https://www.epa.gov/sdwa/proposed-pfas-rescission-rule"
+  },
+  "mn_ha": {
+   "title": "EPA Drinking Water Health Advisory for Manganese (2004)",
+   "url": "https://www.epa.gov/sites/default/files/2014-09/documents/support_cc1_magnese_dwreport_0.pdf"
+  },
+  "usgs_hard": {
+   "title": "USGS Water Science School: Hardness of Water",
+   "url": "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water"
+  },
+  "vt_table": {
+   "title": "Vermont Department of Health: Water Treatment Table (PDF)",
+   "url": "https://www.healthvermont.gov/sites/default/files/document/env-dw-treatment-table.pdf"
+  },
+  "cdc_treat": {
+   "title": "CDC: Guidelines for Treating Well Water",
+   "url": "https://www.cdc.gov/drinking-water/safety/guidelines-for-treating-well-water.html"
+  },
+  "cdc_test": {
+   "title": "CDC: Guidelines for Testing Well Water",
+   "url": "https://www.cdc.gov/drinking-water/safety/guidelines-for-testing-well-water.html"
+  },
+  "cdc_home": {
+   "title": "CDC: About Home Water Treatment Systems",
+   "url": "https://cdc.gov/drinking-water/about/about-home-water-treatment-systems.html"
+  },
+  "epa_labs": {
+   "title": "EPA: Contact Information for Certification Programs and Certified Laboratories for Drinking Water",
+   "url": "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+  },
+  "epa_wells": {
+   "title": "EPA: Protect Your Home's Water (private wells)",
+   "url": "https://www.epa.gov/privatewells/protect-your-homes-water"
+  },
+  "nsf": {
+   "title": "NSF: Standards for Water Treatment Systems",
+   "url": "https://www.nsf.org/consumer-resources/articles/standards-water-treatment-systems"
+  },
+  "usgs_wells": {
+   "title": "USGS: Domestic (Private) Supply Wells",
+   "url": "https://www.usgs.gov/mission-areas/water-resources/science/domestic-private-supply-wells"
+  },
+  "nelsen": {
+   "title": "Nelsen Corporation: Water Softener Sizing Calculator (formula, 75 gal/person/day, iron compensation)",
+   "url": "https://www.nelsencorp.com/resources/water-softener-sizing-calculator"
+  }
+ },
+ "treatments": {
+  "shock": {
+   "name": "Shock chlorination, then retest",
+   "where": "Whole house",
+   "nsf": null,
+   "note": "Disinfects the well and plumbing once. Find and fix the cause (cracked cap, poor grouting, flooding) or the bacteria usually return."
+  },
+  "chlorinator": {
+   "name": "Continuous chlorine injection + contact tank",
+   "where": "Whole house",
+   "nsf": null,
+   "note": "Ongoing disinfection; also oxidizes iron and hydrogen sulfide."
+  },
+  "uv": {
+   "name": "UV disinfection",
+   "where": "Whole house",
+   "nsf": "NSF/ANSI 55",
+   "note": "Ongoing disinfection. Needs clear water: iron, manganese and hardness are usually treated first."
+  },
+  "neutralizer": {
+   "name": "Acid neutralizer (calcite) filter",
+   "where": "Whole house",
+   "nsf": null,
+   "note": "Raises low pH to cut corrosion of copper and lead-bearing plumbing. Adds some hardness."
+  },
+  "oxfilter": {
+   "name": "Oxidation/filtration (air injection, greensand, or similar)",
+   "where": "Whole house",
+   "nsf": null,
+   "note": "Preferred for iron, manganese and hydrogen sulfide."
+  },
+  "aeration": {
+   "name": "Aeration",
+   "where": "Whole house",
+   "nsf": null,
+   "note": "Strips gases such as hydrogen sulfide and radon."
+  },
+  "softener": {
+   "name": "Water softener (cation exchange)",
+   "where": "Whole house",
+   "nsf": "NSF/ANSI 44",
+   "note": "Removes hardness; also removes radium and low levels of dissolved iron and manganese."
+  },
+  "anion": {
+   "name": "Anion exchange",
+   "where": "Whole house",
+   "nsf": null,
+   "note": "Removes nitrate, arsenic, uranium and fluoride. Sulfate competes with nitrate; size it with a water professional."
+  },
+  "adsorptive": {
+   "name": "Adsorptive media (e.g., activated alumina, iron-based media)",
+   "where": "Whole house or one tap",
+   "nsf": "NSF/ANSI 53",
+   "note": "Used for arsenic and fluoride."
+  },
+  "carbon": {
+   "name": "Activated carbon filter",
+   "where": "Whole house or one tap",
+   "nsf": "NSF/ANSI 53 (health claims) / 42 (taste, odor)",
+   "note": "Odor, low-level hydrogen sulfide, and PFAS or lead when certified for them."
+  },
+  "ro": {
+   "name": "Reverse osmosis (usually under-sink, one tap)",
+   "where": "One tap (drinking/cooking)",
+   "nsf": "NSF/ANSI 58",
+   "note": "Removes arsenic, nitrate, fluoride, uranium, radium, lead, copper, PFAS (when certified), sodium, chloride and dissolved solids."
+  },
+  "distill": {
+   "name": "Distillation",
+   "where": "One tap",
+   "nsf": "NSF/ANSI 62",
+   "note": "Possible option for many metals and nitrate; slow and energy-intensive."
+  }
+ },
+ "contaminants": [
+  {
+   "id": "coliform",
+   "name": "Total coliform bacteria",
+   "group": "Bacteria",
+   "type": "presence",
+   "health": true,
+   "limit_text": "Any present: act. (Public systems: MCLG zero.)",
+   "src": [
+    "npdwr",
+    "cdc_treat"
+   ],
+   "treat": [
+    "shock",
+    "chlorinator",
+    "uv"
+   ],
+   "plain": "Coliforms are an indicator that surface water or soil may be getting into the well. Most coliforms don't cause illness themselves, but a positive result means the well isn't sealed against contamination.",
+   "action": "Retest to confirm. Inspect the well cap, casing and grading. Shock-chlorinate, then retest after the chlorine is flushed out. If it keeps coming back, consider continuous disinfection (UV or chlorination).",
+   "slug": "coliform-bacteria"
+  },
+  {
+   "id": "ecoli",
+   "name": "E. coli",
+   "group": "Bacteria",
+   "type": "presence",
+   "health": true,
+   "limit_text": "Any present: do not drink untreated water.",
+   "src": [
+    "npdwr",
+    "cdc_treat"
+   ],
+   "treat": [
+    "shock",
+    "chlorinator",
+    "uv"
+   ],
+   "plain": "E. coli indicates fecal contamination (human or animal) and the possible presence of disease-causing germs.",
+   "action": "Use bottled or boiled water for drinking, cooking and brushing teeth until a retest is clean. Contact your local health department, find the source (septic, livestock, flooding), shock-chlorinate and retest.",
+   "slug": "e-coli"
+  },
+  {
+   "id": "nitrate",
+   "name": "Nitrate (as N)",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "mcl": 10,
+   "health": true,
+   "src": [
+    "npdwr",
+    "vt_table"
+   ],
+   "treat": [
+    "anion",
+    "ro",
+    "distill"
+   ],
+   "plain": "Nitrate comes from fertilizer, manure and septic systems. High levels are especially dangerous for infants under six months (\"blue baby syndrome\").",
+   "action": "Above 10 mg/L: don't use the water for infant formula. Boiling does not remove nitrate; it concentrates it. Look for nearby sources and retest seasonally.",
+   "slug": "nitrate"
+  },
+  {
+   "id": "nitrite",
+   "name": "Nitrite (as N)",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "mcl": 1,
+   "health": true,
+   "src": [
+    "npdwr"
+   ],
+   "treat": [
+    "anion",
+    "ro"
+   ],
+   "plain": "Nitrite is related to nitrate and usually indicates recent contamination from sewage or manure.",
+   "action": "Above 1 mg/L: use another water source for infants and investigate the source.",
+   "slug": "nitrite"
+  },
+  {
+   "id": "arsenic",
+   "name": "Arsenic",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "mcl": 0.01,
+   "health": true,
+   "src": [
+    "npdwr",
+    "vt_table"
+   ],
+   "treat": [
+    "ro",
+    "anion",
+    "adsorptive"
+   ],
+   "plain": "Arsenic occurs naturally in rock in many regions. Long-term exposure raises the risk of several cancers and other health problems. It has no taste or smell.",
+   "action": "Above 0.010 mg/L (10 µg/L): treat drinking and cooking water. Ask the lab whether it can speciate arsenic (As III vs As V), which affects treatment choice.",
+   "slug": "arsenic"
+  },
+  {
+   "id": "lead",
+   "name": "Lead",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "al": 0.015,
+   "al_future": 0.01,
+   "al_future_date": "2027-11-01",
+   "health": true,
+   "src": [
+    "npdwr",
+    "lcri",
+    "vt_table"
+   ],
+   "treat": [
+    "neutralizer",
+    "ro",
+    "carbon"
+   ],
+   "plain": "Lead in well water usually comes from plumbing (old solder, brass fixtures) rather than the aquifer, and corrosive (low-pH) water makes it worse. There is no known safe level; EPA's health goal is zero.",
+   "action": "Public systems act above the 0.015 mg/L action level (dropping to 0.010 mg/L for public systems from Nov 1, 2027 under the LCRI). Any detectable lead is worth reducing: run the tap before drinking, use cold water for cooking, correct low pH, and use a filter certified for lead.",
+   "slug": "lead"
+  },
+  {
+   "id": "copper",
+   "name": "Copper",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "al": 1.3,
+   "smcl": 1.0,
+   "health": true,
+   "src": [
+    "npdwr",
+    "smcl",
+    "vt_table"
+   ],
+   "treat": [
+    "neutralizer",
+    "ro"
+   ],
+   "plain": "Copper usually comes from corroding copper pipes, often because the water's pH is low. Blue-green stains on fixtures are the giveaway.",
+   "action": "Above 1.3 mg/L: health concern. Above 1.0 mg/L: metallic taste and staining. Check pH; an acid neutralizer often fixes the cause.",
+   "slug": "copper"
+  },
+  {
+   "id": "fluoride",
+   "name": "Fluoride",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "mcl": 4.0,
+   "smcl": 2.0,
+   "health": true,
+   "src": [
+    "npdwr",
+    "smcl",
+    "vt_table"
+   ],
+   "treat": [
+    "ro",
+    "adsorptive",
+    "anion"
+   ],
+   "plain": "Fluoride occurs naturally in some aquifers. Above 2 mg/L it can discolor children's teeth; above 4 mg/L long-term it can cause bone problems.",
+   "action": "Above 4.0 mg/L: treat drinking water. Between 2 and 4 mg/L: consider treatment, especially for children.",
+   "slug": "fluoride"
+  },
+  {
+   "id": "uranium",
+   "name": "Uranium",
+   "group": "Radionuclide",
+   "unit": "mg/L",
+   "mcl": 0.03,
+   "health": true,
+   "src": [
+    "npdwr",
+    "vt_table"
+   ],
+   "treat": [
+    "anion",
+    "ro"
+   ],
+   "plain": "Natural uranium occurs in granite and some sedimentary aquifers. The main risk at drinking-water levels is kidney toxicity.",
+   "action": "Above 0.030 mg/L (30 µg/L): treat drinking and cooking water.",
+   "slug": "uranium"
+  },
+  {
+   "id": "radium",
+   "name": "Radium-226 + 228 (combined)",
+   "group": "Radionuclide",
+   "unit": "pCi/L",
+   "mcl": 5,
+   "health": true,
+   "src": [
+    "npdwr",
+    "vt_table"
+   ],
+   "treat": [
+    "softener",
+    "ro"
+   ],
+   "plain": "Radium is a naturally occurring radioactive element that raises cancer risk with long-term exposure.",
+   "action": "Above 5 pCi/L combined: treat. Softeners remove radium well; dispose of regeneration brine according to local rules.",
+   "slug": "radium"
+  },
+  {
+   "id": "alpha",
+   "name": "Gross alpha",
+   "group": "Radionuclide",
+   "unit": "pCi/L",
+   "mcl": 15,
+   "health": true,
+   "src": [
+    "npdwr",
+    "vt_table"
+   ],
+   "treat": [
+    "ro",
+    "softener"
+   ],
+   "plain": "A screening measure of alpha-emitting radioactivity (from uranium, radium and others).",
+   "action": "Above 15 pCi/L: follow up with uranium and radium tests to choose treatment.",
+   "slug": "gross-alpha"
+  },
+  {
+   "id": "pfoa",
+   "name": "PFOA",
+   "group": "PFAS",
+   "unit": "ng/L",
+   "mcl": 4.0,
+   "health": true,
+   "src": [
+    "npdwr",
+    "pfas_ext",
+    "vt_table"
+   ],
+   "treat": [
+    "carbon",
+    "ro"
+   ],
+   "plain": "A \"forever chemical\" from industrial use and firefighting foam. EPA set a 4.0 ng/L (ppt) limit for public water systems in 2024.",
+   "action": "Above 4.0 ng/L: consider a certified carbon or RO system. As of Nov 2026 EPA has proposed (not finalized) extending public-system compliance from 2029 to 2031; the 4.0 limit itself stays.",
+   "slug": "pfoa"
+  },
+  {
+   "id": "pfos",
+   "name": "PFOS",
+   "group": "PFAS",
+   "unit": "ng/L",
+   "mcl": 4.0,
+   "health": true,
+   "src": [
+    "npdwr",
+    "pfas_ext",
+    "vt_table"
+   ],
+   "treat": [
+    "carbon",
+    "ro"
+   ],
+   "plain": "Another widely found PFAS. Same 4.0 ng/L public-system limit as PFOA.",
+   "action": "Above 4.0 ng/L: consider a certified carbon or RO system. Note EPA's 2026 proposal to rescind limits for PFHxS, PFNA and GenX does not cover PFOA or PFOS.",
+   "slug": "pfos"
+  },
+  {
+   "id": "barium",
+   "name": "Barium",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "mcl": 2,
+   "health": true,
+   "src": [
+    "npdwr"
+   ],
+   "treat": [
+    "ro"
+   ],
+   "plain": "Naturally occurring metal.",
+   "action": "Above 2 mg/L: treat.",
+   "slug": null
+  },
+  {
+   "id": "cadmium",
+   "name": "Cadmium",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "mcl": 0.005,
+   "health": true,
+   "src": [
+    "npdwr"
+   ],
+   "treat": [
+    "ro"
+   ],
+   "plain": "Metal from pipe corrosion, batteries, and natural deposits.",
+   "action": "Above 0.005 mg/L: treat.",
+   "slug": null
+  },
+  {
+   "id": "chromium",
+   "name": "Chromium (total)",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "mcl": 0.1,
+   "health": true,
+   "src": [
+    "npdwr"
+   ],
+   "treat": [
+    "ro"
+   ],
+   "plain": "Natural and industrial metal.",
+   "action": "Above 0.1 mg/L: treat.",
+   "slug": null
+  },
+  {
+   "id": "selenium",
+   "name": "Selenium",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "mcl": 0.05,
+   "health": true,
+   "src": [
+    "npdwr"
+   ],
+   "treat": [
+    "ro"
+   ],
+   "plain": "Natural element; essential in small amounts, harmful in excess.",
+   "action": "Above 0.05 mg/L: treat.",
+   "slug": null
+  },
+  {
+   "id": "mercury",
+   "name": "Mercury (inorganic)",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "mcl": 0.002,
+   "health": true,
+   "src": [
+    "npdwr"
+   ],
+   "treat": [
+    "ro"
+   ],
+   "plain": "From natural deposits, industry and landfills.",
+   "action": "Above 0.002 mg/L: treat.",
+   "slug": null
+  },
+  {
+   "id": "antimony",
+   "name": "Antimony",
+   "group": "Inorganic",
+   "unit": "mg/L",
+   "mcl": 0.006,
+   "health": true,
+   "src": [
+    "npdwr"
+   ],
+   "treat": [
+    "ro"
+   ],
+   "plain": "Metal from industry and plumbing solder.",
+   "action": "Above 0.006 mg/L: treat.",
+   "slug": null
+  },
+  {
+   "id": "manganese",
+   "name": "Manganese",
+   "group": "Aesthetic + health advisory",
+   "unit": "mg/L",
+   "smcl": 0.05,
+   "ha": 0.3,
+   "health": false,
+   "src": [
+    "smcl",
+    "mn_ha",
+    "vt_table"
+   ],
+   "treat": [
+    "oxfilter",
+    "softener",
+    "ro"
+   ],
+   "plain": "Common in groundwater. Causes black/brown staining above 0.05 mg/L. EPA's lifetime health advisory is 0.3 mg/L (non-enforceable), and EPA advises the 0.3 level even for short-term exposure in infants under six months.",
+   "action": "Above 0.3 mg/L: treat, especially if infants drink the water. Above 0.05 mg/L: staining and taste.",
+   "slug": "manganese"
+  },
+  {
+   "id": "iron",
+   "name": "Iron",
+   "group": "Aesthetic",
+   "unit": "mg/L",
+   "smcl": 0.3,
+   "health": false,
+   "src": [
+    "smcl",
+    "vt_table"
+   ],
+   "treat": [
+    "oxfilter",
+    "softener"
+   ],
+   "plain": "The most common well-water complaint: orange/red stains, metallic taste, sediment. Not a health hazard at typical levels.",
+   "action": "Above 0.3 mg/L: staining. Low levels of dissolved (clear-water) iron can be handled by a softener; higher levels or iron bacteria usually need oxidation/filtration.",
+   "slug": "iron"
+  },
+  {
+   "id": "sulfate",
+   "name": "Sulfate",
+   "group": "Aesthetic",
+   "unit": "mg/L",
+   "smcl": 250,
+   "health": false,
+   "src": [
+    "smcl"
+   ],
+   "treat": [
+    "ro",
+    "distill"
+   ],
+   "plain": "Salty or bitter taste at high levels.",
+   "action": "Above 250 mg/L: taste issues; consider RO for drinking water.",
+   "slug": null
+  },
+  {
+   "id": "chloride",
+   "name": "Chloride",
+   "group": "Aesthetic",
+   "unit": "mg/L",
+   "smcl": 250,
+   "health": false,
+   "src": [
+    "smcl",
+    "vt_table"
+   ],
+   "treat": [
+    "ro"
+   ],
+   "plain": "Salty taste; can indicate road salt, seawater intrusion or septic influence; corrosive to plumbing.",
+   "action": "Above 250 mg/L: salty taste. Investigate the source.",
+   "slug": null
+  },
+  {
+   "id": "tds",
+   "name": "Total dissolved solids (TDS)",
+   "group": "Aesthetic",
+   "unit": "mg/L",
+   "smcl": 500,
+   "health": false,
+   "src": [
+    "smcl",
+    "cdc_test"
+   ],
+   "treat": [
+    "ro"
+   ],
+   "plain": "Everything dissolved in the water. High TDS causes scale, deposits and taste problems.",
+   "action": "Above 500 mg/L: scale and taste; look at the individual minerals that make it up.",
+   "slug": null
+  },
+  {
+   "id": "zinc",
+   "name": "Zinc",
+   "group": "Aesthetic",
+   "unit": "mg/L",
+   "smcl": 5,
+   "health": false,
+   "src": [
+    "smcl"
+   ],
+   "treat": [
+    "ro"
+   ],
+   "plain": "Metallic taste.",
+   "action": "Above 5 mg/L: metallic taste.",
+   "slug": null
+  },
+  {
+   "id": "ph",
+   "name": "pH",
+   "group": "Aesthetic",
+   "type": "range",
+   "unit": "pH units",
+   "low": 6.5,
+   "high": 8.5,
+   "health": false,
+   "src": [
+    "smcl",
+    "vt_table"
+   ],
+   "treat": [
+    "neutralizer"
+   ],
+   "plain": "Low pH (acidic) water corrodes pipes and can leach lead and copper into your water. High pH can taste slippery or soda-like and form scale.",
+   "action": "Below 6.5: consider an acid neutralizer and test for lead and copper. Above 8.5: usually a taste/scale issue.",
+   "slug": "ph"
+  },
+  {
+   "id": "hardness",
+   "name": "Hardness (as CaCO3)",
+   "group": "Aesthetic",
+   "type": "hardness",
+   "unit": "mg/L",
+   "health": false,
+   "src": [
+    "usgs_hard",
+    "nelsen"
+   ],
+   "treat": [
+    "softener"
+   ],
+   "plain": "Calcium and magnesium. Not a health issue, but causes scale, soap scum and spotty dishes. 17.1 mg/L = 1 grain per gallon (gpg).",
+   "action": "Over 120 mg/L (7 gpg) is classified as hard by USGS. A softener is the standard fix; use the sizing calculator.",
+   "slug": "hardness"
+  },
+  {
+   "id": "h2s",
+   "name": "Hydrogen sulfide (rotten-egg odor)",
+   "group": "Aesthetic",
+   "type": "presence",
+   "health": false,
+   "src": [
+    "smcl",
+    "vt_table"
+   ],
+   "treat": [
+    "oxfilter",
+    "aeration",
+    "chlorinator",
+    "carbon",
+    "shock"
+   ],
+   "plain": "A rotten-egg smell. It can come from the groundwater itself or from sulfur bacteria in the well or plumbing.",
+   "action": "If only the hot water smells, the cause is often inside the water heater; have a plumber check it. If cold water smells too, oxidation/filtration, aeration or chlorination are the preferred whole-house options; carbon handles low levels.",
+   "slug": "hydrogen-sulfide"
+  }
+ ]
+}
