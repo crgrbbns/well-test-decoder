@@ -165,7 +165,8 @@
   "abbr": "MS",
   "state": "Mississippi",
   "program_url": "https://msdh.ms.gov/page/14,1109,188.html",
-  "list_url": "https://msdh.ms.gov/page/14,1112,188.html"
+  "list_url": null,
+  "note": "The lab-list link in EPA's PDF returned 404 on 2026-11-28; use the program page."
  },
  {
   "abbr": "MO",
@@ -238,19 +239,22 @@
   "abbr": "OK",
   "state": "Oklahoma",
   "program_url": "https://www.deq.ok.gov/state-environmental-laboratory-services/laboratory-accreditation/",
-  "list_url": "https://labaccreditation.deq.ok.gov/labaccreditation/"
+  "list_url": "https://labaccreditation.deq.ok.gov/labaccreditation/",
+  "note": "Official list link timed out or errored from our checker on 2026-11-28; it may still work in your browser."
  },
  {
   "abbr": "OR",
   "state": "Oregon",
   "program_url": "https://www.oregon.gov/OHA/PH/LaboratoryServices/EnvironmentalLaboratoryAccreditation/Pages/index.aspx",
-  "list_url": "https://orelap.state.or.us/searchLabs"
+  "list_url": "https://orelap.state.or.us/searchLabs",
+  "note": "Official list link timed out or errored from our checker on 2026-11-28; it may still work in your browser."
  },
  {
   "abbr": "PA",
   "state": "Pennsylvania",
   "program_url": "https://www.pa.gov/services/dep/apply-for-laboratory-accreditation",
-  "list_url": "http://cedatareporting.pa.gov/Reportserver/Pages/ReportViewer.aspx?/Public/DEP/Labs/SSRS/Lab_Certification"
+  "list_url": "http://cedatareporting.pa.gov/Reportserver/Pages/ReportViewer.aspx?/Public/DEP/Labs/SSRS/Lab_Certification",
+  "note": "Official list link timed out or errored from our checker on 2026-11-28; it may still work in your browser."
  },
  {
   "abbr": "PR",
