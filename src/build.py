@@ -2,7 +2,7 @@
 """Static site generator for Well Test Decoder. Run: python3 src/build.py  (writes HTML into the site root)."""
 import json, os, html, datetime
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE_URL=os.environ.get("SITE_URL","https://welltestdecoder.com")  # proposed domain, NOT yet registered
+SITE_URL=os.environ.get("SITE_URL") or json.load(open(os.path.join(ROOT,"site.config.json")))["site_url"].rstrip("/")  # switch domains by editing site.config.json, then rebuild
 BRAND="Well Test Decoder"
 D=json.load(open(os.path.join(ROOT,"data/contaminants.json")))
 LABS=json.load(open(os.path.join(ROOT,"data/state-labs.json")))
@@ -103,7 +103,7 @@ simple("about.html","About & editorial standards","How Well Test Decoder researc
 simple("disclosure.html","Affiliate disclosure","How Well Test Decoder may earn money.","<p>Some links on this site may become affiliate links. If you buy through one, we may earn a commission at no extra cost to you. <strong>As of this version, no affiliate or sponsored links are active.</strong> When added, each will be labeled next to the link. Results, flags and treatment lists are generated from public standards and are never influenced by partners.</p>")
 simple("privacy.html","Privacy","Privacy policy for Well Test Decoder.","<p>The decoder and calculators run entirely in your browser. The numbers you type are not sent to us or stored on a server. If you use the share link, your entries are placed in the page address (after the #) on your own device only.</p><p>This version uses no cookies and no analytics. If privacy-friendly analytics are added later, this page will be updated first.</p>")
 simple("terms.html","Terms of use","Terms of use for Well Test Decoder.","<p>Information on this site is educational and provided as-is, without warranty. It is not medical, legal, or engineering advice. Water-quality decisions, especially for infants, pregnancy, or health conditions, should be confirmed with a state-certified laboratory, your local health department, and qualified professionals. Regulatory values can change; always check the linked source.</p>")
-simple("corrections.html","Corrections & removal requests","Report an error or request a change.","<p>Found an outdated limit, a broken source link, or something unclear? We fix verified errors promptly and note the date on the page.</p><p><strong>Contact:</strong> a monitored contact address will be published here at launch. (Prototype: no inbox is connected yet.)</p>")
+simple("corrections.html","Corrections & removal requests","Report an error or request a change.","<p>Found an outdated limit, a broken source link, or something unclear? We fix verified errors promptly and note the date on the page.</p><p><strong>Contact:</strong> a monitored contact address is not set up yet. Until then, corrections can be reported as an issue on this site&rsquo;s public GitHub repository: <a href='https://github.com/crgrbbns/well-test-decoder/issues'>github.com/crgrbbns/well-test-decoder/issues</a>.</p>")
 # sitemap/robots
 urls=["","softener.html","labs.html","contaminants/index.html"]+[f"contaminants/{c['slug']}.html" for c in pages]+["about.html","disclosure.html","privacy.html","terms.html","corrections.html"]
 write("sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls)+"</urlset>\n")

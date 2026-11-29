@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://welltestdecoder.com/sitemap.xml
+Sitemap: https://crgrbbns.github.io/well-test-decoder/sitemap.xml
