@@ -1,0 +1,25 @@
+{
+  "_comment": "SINGLE SOURCE for every partner/vendor link on the site. To activate an affiliate program: replace `url` with the tracking URL from the partner dashboard, set `affiliate` to true, set `approved_on`, rebuild (python3 src/build.py) and push. Disclosure text switches automatically.",
+  "tapscore": {
+    "name": "Tap Score",
+    "url": "https://mytapscore.com/products/essential-well-water-test",
+    "affiliate": false,
+    "approved_on": null,
+    "TODO": "SWAP to Refersion affiliate link after approval (apply: https://simplewater.refersion.com/). Program: 10% of sale, 90-day attribution.",
+    "headline": "Need a full well test?",
+    "body": "Tap Score's Essential Well Water Test is a mail-in kit analyzed by a certified lab, covering bacteria, nitrate, metals and other common well contaminants. Your state's certified-lab list is a good alternative; local labs are often cheaper.",
+    "button": "See the Tap Score well test"
+  },
+  "springwell": {
+    "name": "SpringWell",
+    "url": "https://www.springwellwater.com/product-category/well-water/",
+    "url_softener": "https://www.springwellwater.com/product-category/water-softeners/",
+    "affiliate": false,
+    "approved_on": null,
+    "TODO": "SWAP both URLs to Everflow tracking links after approval (apply: https://springwell.everflowclient.io/affiliate/signup). Program: 10-20% by product, 30-day cookie.",
+    "headline": "Comparing whole-house equipment?",
+    "body": "SpringWell sells whole-house well-water filters (iron, sulfur, manganese) and softeners. Confirm your results with a certified-lab retest first, and choose equipment certified for your specific contaminant.",
+    "button": "Browse SpringWell well-water systems",
+    "button_softener": "Browse SpringWell softeners"
+  }
+}

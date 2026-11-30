@@ -1,1 +1,10 @@
-{"site_url": "https://crgrbbns.github.io/well-test-decoder"}
+{
+  "site_url": "https://crgrbbns.github.io/well-test-decoder",
+  "_comment": "site_url drives canonical URLs, sitemap and robots. For the custom domain set https://welltestdecoder.com and rebuild. analytics: leave null until Craig approves; set goatcounter_code (e.g. 'welltestdecoder') and/or cf_beacon_token, rebuild, push.",
+  "analytics": {
+    "goatcounter_code": null,
+    "cf_beacon_token": null
+  },
+  "contact_email": null,
+  "contact_email_pending": "contact@welltestdecoder.com"
+}

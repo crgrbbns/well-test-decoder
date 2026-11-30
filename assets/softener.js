@@ -10,7 +10,8 @@ function calc(e){ if(e) e.preventDefault();
   let h=`<h2>Result</h2><table><tr><th>Daily water use</th><td>${daily.toLocaleString()} gallons (${ppl} × ${gal})</td></tr><tr><th>Effective hardness</th><td>${eff.toFixed(1)} gpg (${hard.toFixed(1)} hardness + ${iron} ppm iron × ${ironf})</td></tr><tr><th>Daily grain load</th><td>${Math.round(load).toLocaleString()} grains/day</td></tr><tr><th>Capacity needed between regenerations</th><td><strong>${Math.round(need).toLocaleString()} grains</strong> (${days}-day regeneration)</td></tr><tr><th>Estimated nominal size class</th><td>${cls?`<strong>${cls.toLocaleString()}-grain class</strong>`:'Larger than 110,000-grain class: consider twin-tank or commercial sizing'}<br><span class="small muted">Estimate: nominal ratings assume maximum salt; real capacity at an efficient salt dose is lower. Scaled from Nelsen's worked example (21,600 grains needed → 32,000-grain class). Confirm against the manufacturer's salt-adjusted capacity.</span></td></tr></table>`;
   if(iron>1) h+=`<p class="notice">Iron above 1 ppm should usually be treated separately (oxidation/filtration) rather than relying on the softener alone (Nelsen). <a href="contaminants/iron.html">Iron guide →</a></p>`;
   if(hard<=3.5) h+=`<p class="notice">At ${hard.toFixed(1)} gpg (≤60 mg/L) your water is classified as soft by USGS; a softener may not be needed.</p>`;
-  const r=document.getElementById('soft-out'); r.hidden=false; r.innerHTML=h;
+  h+=`<p class="small">Sizing is an estimate. Confirm hardness and iron with a <a href="labs.html">certified-lab</a> result before buying.</p>`;
+  const r=document.getElementById('soft-out'); r.hidden=false; r.innerHTML=h; if(e&&window.wtdTrack) window.wtdTrack('softener_run');
 }
 f.addEventListener('submit',calc); if(q.get('gpg')) calc();
 })();

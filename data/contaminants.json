@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "retrieved": "2026-11-28",
+  "retrieved": "2026-11-29",
   "units_note": "Limits stored in mg/L unless unit says otherwise."
  },
  "sources": {
@@ -67,6 +67,10 @@
   "nelsen": {
    "title": "Nelsen Corporation: Water Softener Sizing Calculator (formula, 75 gal/person/day, iron compensation)",
    "url": "https://www.nelsencorp.com/resources/water-softener-sizing-calculator"
+  },
+  "epa_infants": {
+   "title": "EPA: Private Wells and Drinking Water Safety and Infants",
+   "url": "https://www.epa.gov/children/private-wells-and-drinking-water-safety-and-infants"
   }
  },
  "treatments": {
@@ -193,7 +197,8 @@
    "health": true,
    "src": [
     "npdwr",
-    "vt_table"
+    "vt_table",
+    "epa_infants"
    ],
    "treat": [
     "anion",

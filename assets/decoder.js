@@ -41,15 +41,16 @@ function evaluate(){
     out.push({c,sev:0,head:lim!=null?`Below the EPA limit (${fmt(lim,c.unit)})`:c.smcl!=null?`Below the EPA guideline (${fmt(c.smcl,c.unit)})`:'No federal limit exceeded',val:vs});
   });
   render(out,tested);
-  try{ const q=new URLSearchParams(); for(const [k,v] of fd.entries()) if(v && !(k.endsWith('__u')&&!fd.get(k.slice(0,-3)))) q.set(k,v); history.replaceState(null,'','#'+q.toString()); }catch(e){}
 }
+function shareLink(){ const fd=new FormData(form); const q=new URLSearchParams(); for(const [k,v] of fd.entries()) if(v && !(k.endsWith('__u')&&!fd.get(k.slice(0,-3)))) q.set(k,v); return location.href.split('#')[0]+'#'+q.toString(); }
+function track(n){ if(window.wtdTrack) window.wtdTrack(n); }
 const cls={3:'s-health',2:'s-adv',1:'s-nuis',0:'s-ok'}; const lab={3:'Health concern',2:'Advisory',1:'Nuisance / aesthetic',0:'OK'};
 function render(out,tested){
   const box=document.getElementById('results'); box.hidden=false;
   if(!out.length){ box.innerHTML='<p>Enter at least one result above.</p>'; return; }
   out.sort((a,b)=>b.sev-a.sev);
   const problems=out.filter(o=>o.sev>0);
-  let h=`<h2>Your results</h2><p class="muted small">${problems.length} of ${out.length} entered results need attention. This is an educational summary based on federal guidelines, not a medical or engineering diagnosis.</p>`;
+  let h=`<h2>Your results</h2><p class="muted small">${problems.length} of ${out.length} entered results need attention. This is an educational summary based on federal guidelines, not a medical or engineering diagnosis.</p><div class="safety" role="note"><strong>Not a guarantee of safety.</strong> These flags cover only what you entered. &ldquo;OK&rdquo; results do not prove your water is safe; untested contaminants may be present. Retest via a <a href="labs.html">state-certified lab</a> before relying on these results or buying treatment.</div>`;
   out.forEach(o=>{ h+=`<div class="res ${cls[o.sev]}"><h3>${o.c.name}: ${o.head}</h3><p><span class="tag">${lab[o.sev]}</span><span class="tag">Your result: ${o.val}</span></p>${o.sev>0?`<p>${o.c.plain}</p><p><strong>What to do:</strong> ${o.c.action}</p><p class="small"><strong>Treatment options:</strong> ${o.c.treat.map(t=>T[t].name).join('; ')}</p>`:''}<p class="small muted">Source: ${srcLinks(o.c)}.${page(o.c)}</p></div>`; });
   // plan
   if(problems.length){
@@ -61,15 +62,17 @@ function render(out,tested){
     steps.forEach(t=>{ h+=`<li><strong>${T[t].name}</strong> <span class="tag">${T[t].where}</span>${T[t].nsf?`<span class="tag">Look for ${T[t].nsf}</span>`:''}<br><span class="small">For: ${pick[t].join(', ')}. ${T[t].note}</span></li>`; });
     h+=`</ol><p class="small">Before buying anything: confirm with a retest at a <a href="labs.html">state-certified lab</a>, and choose equipment certified for the specific contaminant (<a href="${S.nsf.url}" target="_blank" rel="noopener">NSF standards explained</a>). Treatment mapping: <a href="${S.vt_table.url}" target="_blank" rel="noopener">Vermont Dept. of Health treatment table</a>, <a href="${S.cdc_home.url}" target="_blank" rel="noopener">CDC</a>.</p>`;
     const hard=out.find(o=>o.hard); if(hard) h+=`<p><a class="btn" href="softener.html?gpg=${hard.hard.toFixed(1)}${(()=>{const i=out.find(o=>o.c.id==='iron');return i?'&iron='+parseFloat(i.val):''})()}">Size a softener for ${hard.hard.toFixed(1)} gpg →</a></p>`;
+    const ws=steps.some(t=>['oxfilter','aeration','softener'].includes(t)); if(ws && window.wtdCta) h+=window.wtdCta('springwell',steps.includes('softener')&&!steps.some(t=>['oxfilter','aeration'].includes(t))?'softener':null);
     h+=`</div>`;
   }
   const missing=['coliform','nitrate','ph','tds'].filter(x=>!tested.includes(x));
-  if(missing.length) h+=`<div class="notice"><strong>Missing from your report:</strong> ${missing.map(x=>byId[x].name).join(', ')}. CDC and EPA recommend testing private wells every year for total coliform bacteria, nitrates, total dissolved solids and pH (<a href="${S.cdc_test.url}" target="_blank" rel="noopener">CDC</a>). <a href="labs.html">Find a certified lab in your state →</a></div>`;
-  h+=`<p class="noprint"><button type="button" class="secondary" onclick="window.print()">Print / save as PDF</button></p>`;
+  if(missing.length) h+=`<div class="notice"><strong>Missing from your report:</strong> ${missing.map(x=>byId[x].name).join(', ')}. CDC and EPA recommend testing private wells every year for total coliform bacteria, nitrates, total dissolved solids and pH (<a href="${S.cdc_test.url}" target="_blank" rel="noopener">CDC</a>). <a href="labs.html">Find a certified lab in your state →</a></div>`+(window.wtdCta?window.wtdCta('tapscore'):'');
+  h+=`<p class="noprint"><button type="button" class="secondary" onclick="window.print()">Print / save as PDF</button> <button type="button" class="secondary" id="btn-share">Copy private share link</button> <span class="small muted" id="share-msg"></span></p>`;
   box.innerHTML=h; box.scrollIntoView({behavior:'smooth',block:'start'});
+  const sb=document.getElementById('btn-share'); if(sb) sb.addEventListener('click',()=>{ const u=shareLink(); const m=document.getElementById('share-msg'); (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{m.textContent='Copied. Your results are inside this link; share it only with people you trust.';},()=>{prompt('Copy this link (it contains your results):',u);}); track('decoder_share_copy'); });
 }
-form.addEventListener('submit',e=>{e.preventDefault();evaluate();});
-document.getElementById('btn-example').addEventListener('click',()=>{ const ex={coliform:'present',nitrate:'4.2',iron:'1.8',manganese:'0.12',hardness:'290',ph:'6.2',arsenic:'14',h2s:'present'}; form.reset(); for(const k in ex){ const el=form.elements[k]; if(el) el.value=ex[k]; } form.elements['arsenic__u'].value='µg/L (ppb)'; evaluate(); });
+form.addEventListener('submit',e=>{e.preventDefault();evaluate();track('decoder_run');});
+document.getElementById('btn-example').addEventListener('click',()=>{ const ex={coliform:'present',nitrate:'4.2',iron:'1.8',manganese:'0.12',hardness:'290',ph:'6.2',arsenic:'14',h2s:'present'}; form.reset(); for(const k in ex){ const el=form.elements[k]; if(el) el.value=ex[k]; } form.elements['arsenic__u'].value='µg/L (ppb)'; evaluate(); track('decoder_example'); });
 // restore from hash
-if(location.hash.length>1){ const q=new URLSearchParams(location.hash.slice(1)); let any=false; for(const [k,v] of q){ const el=form.elements[k]; if(el){el.value=v;any=true;} } if(any) evaluate(); }
+if(location.hash.length>1){ const q=new URLSearchParams(location.hash.slice(1)); let any=false; for(const [k,v] of q){ const el=form.elements[k]; if(el){el.value=v;any=true;} } if(any){ evaluate(); history.replaceState(null,'',location.pathname+location.search); } }
 })();

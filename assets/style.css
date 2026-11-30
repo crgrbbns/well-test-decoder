@@ -33,3 +33,8 @@ footer.site ul{list-style:none;padding:0;margin:8px 0;display:flex;flex-wrap:wra
 .sources li{margin-bottom:4px}
 @media (max-width:600px){.hero h1{font-size:1.55rem}html{font-size:16px}}
 @media print{header.site,footer.site,.noprint{display:none}}
+.safety{border:2px solid #b45309;background:#fff7ed;border-radius:10px;padding:12px 14px;margin:14px 0}
+.safety strong:first-child{color:#9a3412}
+.cta{border:1px dashed #0b6e8a;background:#f0f9fb;border-radius:10px;padding:12px 14px;margin:14px 0}
+.cta .cta-h{margin:0 0 4px}.cta .cta-disc{margin-bottom:0}
+@media print{.cta{display:none}}
