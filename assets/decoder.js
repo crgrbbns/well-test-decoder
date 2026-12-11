@@ -10,6 +10,7 @@ function field(c){
   if(c.type==='presence'){ w.innerHTML=`<label for="${id}">${c.name}</label><select id="${id}" name="${c.id}"><option value="">Not tested</option><option value="absent">Absent / negative</option><option value="present">Present / positive${c.id==='h2s'?' (I smell it)':''}</option></select>`; }
   else if(c.type==='range'){ w.innerHTML=`<label for="${id}">${c.name}</label><input id="${id}" name="${c.id}" inputmode="decimal" placeholder="e.g. 7.1" autocomplete="off">`; }
   else { w.innerHTML=`<label for="${id}">${c.name}</label><div class="row"><input id="${id}" name="${c.id}" inputmode="decimal" placeholder="value, ND, or <0.001" autocomplete="off"><select aria-label="${c.name} unit" name="${c.id}__u">${unitOpts(c).map(u=>`<option>${u}</option>`).join('')}</select></div>`; }
+  if(c.id==='nitrate'||c.id==='nitrite'){ const n=document.createElement('span'); n.className='small muted'; n.textContent='Enter as nitrogen ("as N"). If your report says "as NO3", divide nitrate by 4.43 first (nitrite by 3.29).'; w.appendChild(n); }
   return w;
 }
 C.forEach(c=>{(PRIMARY.includes(c.id)?prim:more).appendChild(field(c));});
