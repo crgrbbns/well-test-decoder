@@ -1,5 +1,5 @@
 // Checks CTAs+disclosures, event hooks (names only), no value leakage, safety text. BASE env var.
-const { chromium } = require('/workspace/sermony-app/node_modules/playwright');
+const { chromium } = require('/workspace/everoak/qa/node_modules/playwright');
 const BASE=(process.env.BASE||'http://localhost:8765').replace(/\/$/,'');
 (async()=>{
   const b=await chromium.launch(); const pg=await b.newPage(); const fails=[]; const reqs=[];

@@ -290,7 +290,8 @@
   "abbr": "TX",
   "state": "Texas",
   "program_url": "https://www.tceq.texas.gov/agency/qa/env_lab_accreditation.html",
-  "list_url": "https://ab.qamanager.com/publicparameters/52"
+  "list_url": "https://ab.qamanager.com/publicparameters/52",
+  "note": "Texas has no state drinking-water standards for private wells; EPA limits are the usual benchmark. Free or low-cost screening may be available through Texas A&M AgriLife's Texas Well Owner Network (twon.tamu.edu) and local groundwater districts, but screenings are not a substitute for a full certified-lab panel."
  },
  {
   "abbr": "UT",

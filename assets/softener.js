@@ -4,6 +4,10 @@ const q=new URLSearchParams(location.search); if(q.get('gpg')){f.hard.value=q.ge
 const classes=[16000,24000,32000,40000,48000,64000,80000,96000,110000];
 function calc(e){ if(e) e.preventDefault();
   const ppl=+f.people.value||0, gal=+f.gal.value||75, days=+f.days.value||3; let hard=+f.hard.value||0; if(f.hu.value!=='gpg') hard=hard/17.1; const iron=+f.iron.value||0, ironf=+f.ironf.value||4;
+  const bad=(m)=>{ const r=document.getElementById('soft-out'); r.hidden=false; r.innerHTML='<div class="notice" role="alert">'+m+'</div>'; };
+  if(!(+f.people.value>=1)) return bad('Enter at least 1 person in the home.');
+  if(!(hard>0)) return bad('Enter your water hardness from your lab report (mg/L as CaCO3, or gpg). If your result is zero, the water is soft and you don\u2019t need a softener.');
+  if(hard<0||iron<0) return bad('Hardness and iron can\u2019t be negative.');
   const eff=hard+iron*ironf; const daily=ppl*gal; const load=daily*eff; const need=load*days;
   // Nelsen worked example: 21,600 grains needed -> 32,000-grain class (ratio ~0.675). Estimate only.
   const cls=classes.find(c=>c*0.675>=need);

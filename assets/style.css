@@ -38,3 +38,4 @@ footer.site ul{list-style:none;padding:0;margin:8px 0;display:flex;flex-wrap:wra
 .cta{border:1px dashed #0b6e8a;background:#f0f9fb;border-radius:10px;padding:12px 14px;margin:14px 0}
 .cta .cta-h{margin:0 0 4px}.cta .cta-disc{margin-bottom:0}
 @media print{.cta{display:none}}
+@media(max-width:700px){table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}

@@ -1,5 +1,5 @@
 // Smoke test: node tests/smoke.cjs (needs playwright; BASE env default http://localhost:8765)
-const path='/workspace/sermony-app/node_modules/playwright';
+const path='/workspace/everoak/qa/node_modules/playwright';
 const { chromium } = require(process.env.PW || path);
 const BASE=process.env.BASE||'http://localhost:8765';
 (async()=>{
